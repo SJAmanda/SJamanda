@@ -41,5 +41,5 @@ Ingeniera en Desarrollo y Gestión de Software y TSU en Desarrollo de Software M
 ### Contacto
 
 * **GitHub:** [@SJamanda](https://github.com/SJamanda)
-* **Correo:** amandajacobo1001@gmail.com
+* **Correo:** amandajacobo10@gmail.com
 * **Ubicación:** Estado de México, México
