@@ -21,19 +21,19 @@ Ingeniera en Desarrollo y Gestión de Software y TSU en Desarrollo de Software M
 
 ### Proyectos Destacados
 
-* **AquaControl** — Plataforma web de administración y gestión de cobros de agua. Desarrollo de módulos backend para secciones, adeudos y avisos por localidad (`PHP`, `Laravel`, `MySQL`).
-* **Vibeer (SGM)** — Plataforma híbrida para la reserva de artistas musicales con integración de pagos en entorno de pruebas (`PHP`, `Laravel`, `PostgreSQL`, `Vue.js`, `Quasar`).
-* **Portal de Boletaje y Control de Acceso** — Sistema web para gestión de eventos tecnológicos con generación y validación de códigos QR cifrados de un solo uso (`PHP`, `Laravel`).
+* **[AquaControl](https://github.com/temolzin/AquaGeneric)** — Plataforma web de administración y gestión de cobros de agua. Desarrollo de módulos backend para secciones, adeudos y avisos por localidad (`PHP`, `Laravel`, `MySQL`).
+* **[Vibeer (SGM)](https://github.com/temolzin/backendMusic)** — Plataforma híbrida para la reserva de artistas musicales con integración de pagos en entorno de pruebas (`PHP`, `Laravel`, `PostgreSQL`, `Vue.js`, `Quasar`) — *ver también [frontendMusic](https://github.com/temolzin/frontendMusic)*.
+* **[Portal de Boletaje y Control de Acceso](https://github.com/temolzin/Event-ticket-portal)** — Sistema web para gestión de eventos tecnológicos con generación y validación de códigos QR cifrados de un solo uso (`PHP`, `Laravel`).
 * **Sitio Corporativo Root Heim Company** — Desarrollo e implementación de la presencia web corporativa (`HTML5`, `CSS3`, `JavaScript`).
 * **Aplicación Móvil Inclusiva** — Desarrollo móvil enfocado en accesibilidad durante estadía profesional en CICACEP SAS DE CV.
-* **ONI (Proyecto Académico 2D)** — Programación de lógica de enemigos y flujo de animaciones en videojuego 2D estilo *Beat 'Em Up* (`Unity`, `C#`, `Git`).
+* **[ONI (Proyecto Académico 2D)](https://github.com/And-Y21/oni-videogame)** — Programación de lógica de enemigos y flujo de animaciones en videojuego 2D estilo *Beat 'Em Up* (`Unity`, `C#`, `Git`).
 
 ---
 
-### Actividad en GitHub
+### Enfoque Técnico
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SJamanda&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9" alt="Lenguajes más usados" />
+  <img src="./assets/stack-bar.svg" alt="Distribución de Stack Tecnológico" width="100%" />
 </div>
 
 ---
@@ -41,4 +41,5 @@ Ingeniera en Desarrollo y Gestión de Software y TSU en Desarrollo de Software M
 ### Contacto
 
 * **GitHub:** [@SJamanda](https://github.com/SJamanda)
+* **Correo:** amandajacobo1001@gmail.com
 * **Ubicación:** Estado de México, México
