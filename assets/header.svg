@@ -1,44 +1,41 @@
-<div align="center">
-  <img src="./assets/header.svg" alt="Amanda Suárez Jacobo - Desarrolladora Backend y Full-Stack" width="100%" />
-</div>
+<svg width="850" height="170" viewBox="0 0 850 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="850" height="170" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1.5" />
+  
+  
+  <g opacity="0.12" stroke="#58A6FF" stroke-width="0.7">
+    <line x1="0" y1="42" x2="850" y2="42" />
+    <line x1="0" y1="85" x2="850" y2="85" />
+    <line x1="0" y1="128" x2="850" y2="128" />
+    <line x1="620" y1="0" x2="620" y2="170" />
+    <line x1="700" y1="0" x2="700" y2="170" />
+    <line x1="780" y1="0" x2="780" y2="170" />
+  </g>
 
-<br />
+  
+  <g transform="translate(650, 25)">
+    <polygon points="75,10 135,45 135,105 75,140 15,105 15,45" stroke="#2EA043" stroke-width="1.5" fill="none" opacity="0.6">
+      <animateTransform attributeName="transform" type="rotate" from="0 75 75" to="360 75 75" dur="28s" repeatCount="indefinite" />
+    </polygon>
+    <polygon points="75,28 118,52 118,98 75,122 32,98 32,52" stroke="#58A6FF" stroke-width="1.2" fill="none" opacity="0.5">
+      <animateTransform attributeName="transform" type="rotate" from="360 75 75" to="0 75 75" dur="18s" repeatCount="indefinite" />
+    </polygon>
+    <circle cx="75" cy="75" r="8" fill="#2EA043">
+      <animate attributeName="r" values="6;10;6" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="75" cy="10" r="3.5" fill="#58A6FF" />
+    <circle cx="135" cy="105" r="3.5" fill="#2EA043" />
+    <circle cx="15" cy="105" r="3.5" fill="#58A6FF" />
+  </g>
 
-Ingeniera en Desarrollo y Gestión de Software y TSU en Desarrollo de Software Multiplataforma. Enfoco mi trabajo en el desarrollo backend y full-stack, construyendo sistemas web funcionales, APIs, módulos administrativos y soluciones orientadas a negocio con código limpio y mantenible.
-
----
-
-### Stack Tecnológico
-
-| Área | Tecnologías |
-| :--- | :--- |
-| **Backend** | PHP, Laravel, Java, Python, C# |
-| **Frontend** | Vue.js, Quasar Framework, JavaScript, HTML5, CSS3, Bootstrap, jQuery |
-| **Bases de datos** | MySQL, PostgreSQL |
-| **Herramientas y flujo** | Git, GitHub, Docker, Postman, Scrum |
-
----
-
-### Proyectos Destacados
-
-* **AquaControl** — Plataforma web de administración y gestión de cobros de agua. Desarrollo de módulos backend para secciones, adeudos y avisos por localidad (`PHP`, `Laravel`, `MySQL`).
-* **Vibeer (SGM)** — Plataforma híbrida para la reserva de artistas musicales con integración de pagos en entorno de pruebas (`PHP`, `Laravel`, `PostgreSQL`, `Vue.js`, `Quasar`).
-* **Portal de Boletaje y Control de Acceso** — Sistema web para gestión de eventos tecnológicos con generación y validación de códigos QR cifrados de un solo uso (`PHP`, `Laravel`).
-* **Sitio Corporativo Root Heim Company** — Desarrollo e implementación de la presencia web corporativa (`HTML5`, `CSS3`, `JavaScript`).
-* **Aplicación Móvil Inclusiva** — Desarrollo móvil enfocado en accesibilidad durante estadía profesional en CICACEP SAS DE CV.
-* **ONI (Proyecto Académico 2D)** — Programación de lógica de enemigos y flujo de animaciones en videojuego 2D estilo *Beat 'Em Up* (`Unity`, `C#`, `Git`).
-
----
-
-### Actividad en GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SJamanda&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9" alt="Lenguajes más usados" />
-</div>
-
----
-
-### Contacto
-
-* **GitHub:** [@SJamanda](https://github.com/SJamanda)
-* **Ubicación:** Estado de México, México
+  
+  <text x="40" y="68" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="26" font-weight="700">
+    Amanda Suárez Jacobo
+  </text>
+  <text x="40" y="98" fill="#3FB950" font-family="&#39;SFMono-Regular&#39;, Consolas, &#39;Liberation Mono&#39;, Menlo, monospace" font-size="14" font-weight="600">
+    Desarrolladora Backend &amp; Full-Stack · Ingeniería en Desarrollo y Gestión de Software
+  </text>
+  <text x="40" y="128" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13">
+    PHP · Laravel · Vue.js · PostgreSQL · MySQL · Arquitectura Web
+  </text>
+</svg>
